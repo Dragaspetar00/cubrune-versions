@@ -1,6 +1,17 @@
 {
-    "latest":  "0.24.3",
+    "latest":  "0.24.4",
     "versions":  [
+                     {
+                         "version":  "0.24.4",
+                         "date":  "2026-12-01",
+                         "notes":  [
+                                       "Küçük köylerin çiftçileri de iki tarlaya gidiyor; batıdaki buğday tarlası artık hasat edilip ekiliyor."
+                                   ],
+                         "file":  "Cubrune-0.24.4.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.24.4/Cubrune-0.24.4.zip",
+                         "sha256":  "44bb0fce4cf03b9d86b22a88c2fc232b8b384c395bb08bb2f1fe15f66c27ee45",
+                         "size":  4154454
+                     },
                      {
                          "version":  "0.24.3",
                          "date":  "2026-12-01",
