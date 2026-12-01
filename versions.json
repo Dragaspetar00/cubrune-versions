@@ -1,6 +1,18 @@
 {
-    "latest":  "0.24.2",
+    "latest":  "0.24.3",
     "versions":  [
+                     {
+                         "version":  "0.24.3",
+                         "date":  "2026-12-01",
+                         "notes":  [
+                                       "Köy çiftçileri yalnızca tarlanın bozulmuş kısmını yeniden sürüyor; tarla şeridindeki tek başına toprağa dokunmuyor.",
+                                       "Çiftçiler boş tarlanın doğu yanına havuç, batı yanına buğday ekiyor."
+                                   ],
+                         "file":  "Cubrune-0.24.3.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.24.3/Cubrune-0.24.3.zip",
+                         "sha256":  "42af03a0167d662436fee64e76668097a19423b6e4a5fc292a683b04826476e1",
+                         "size":  4154262
+                     },
                      {
                          "version":  "0.24.2",
                          "date":  "2026-12-01",
