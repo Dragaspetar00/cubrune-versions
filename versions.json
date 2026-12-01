@@ -1,6 +1,19 @@
 {
-    "latest":  "0.24.0",
+    "latest":  "0.24.1",
     "versions":  [
+                     {
+                         "version":  "0.24.1",
+                         "date":  "2026-12-01",
+                         "notes":  [
+                                       "Köylerdeki yapı ustası artık gerçekten yeni ev inşa ediyor; duvar ya da ağaç arkasında takılıp kalmıyor.",
+                                       "Yağmacı baskınında hediye ve indirim için yağmacılarla savaşmak gerekiyor; muhafızlar baskını tek başına püskürtürse \"Yağmacılar çekildi.\" yazar.",
+                                       "Yangında yalnızca ahşap sandık ve istasyonlar yanıp içindekileri döker; taş fırın ve ocak yanmaz."
+                                   ],
+                         "file":  "Cubrune-0.24.1.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.24.1/Cubrune-0.24.1.zip",
+                         "sha256":  "e67238320f8e295207f09cd5035c57aad98a35eb3ee3f86d92505fd7614b974c",
+                         "size":  4156472
+                     },
                      {
                          "version":  "0.24.0",
                          "date":  "2026-11-28",
