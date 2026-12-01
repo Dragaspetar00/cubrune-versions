@@ -1,6 +1,17 @@
 {
-    "latest":  "0.24.1",
+    "latest":  "0.24.2",
     "versions":  [
+                     {
+                         "version":  "0.24.2",
+                         "date":  "2026-12-01",
+                         "notes":  [
+                                       "Köy çiftçileri yalnızca köyün kendi tarlalarında çalışıyor; oyuncunun su kenarındaki toprağını sürmüyor, ekinlerini biçmiyor."
+                                   ],
+                         "file":  "Cubrune-0.24.2.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.24.2/Cubrune-0.24.2.zip",
+                         "sha256":  "ae3f88caf60a272df6a535599223c3ad0126c322dee6553db1d885b8b8a39865",
+                         "size":  4152053
+                     },
                      {
                          "version":  "0.24.1",
                          "date":  "2026-12-01",
