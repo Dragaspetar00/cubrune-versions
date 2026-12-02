@@ -1,6 +1,20 @@
 {
-    "latest":  "0.26.1",
+    "latest":  "0.26.2",
     "versions":  [
+                     {
+                         "version":  "0.26.2",
+                         "date":  "2026-12-03",
+                         "notes":  [
+                                       "Motor\u0027da genel geri alma: Ctrl+Z son değişikliği (blok, eşya, yaratık, tarif, biyom, köy, yapı, model, dünya ayarı) geri alır, Ctrl+Y yineler; 40 adım tutulur.",
+                                       "Yapılar sekmesinde \"3B\" düğmesi: çizilen ev döndürülebilen 3B görünümde gösterilir.",
+                                       "Eşyalara \"Kullanım\" seçeneği: Motor\u0027da yapılan yeni bir çapa, tohum, kova, testi, vagon, makas ya da yay yerleşik olanın işini yapar.",
+                                       "Tarif malzemeleri, köylü sözleri, köylü isimleri, biyom bitkileri ve sürüm notları ekrana sığmayınca fare tekerleğiyle kaydırılır."
+                                   ],
+                         "file":  "Cubrune-0.26.2.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.26.2/Cubrune-0.26.2.zip",
+                         "sha256":  "752036e460e27fc2ae326d081230e75d878d0f38a1006a3b4561cf4ed51d2d7b",
+                         "size":  4190336
+                     },
                      {
                          "version":  "0.26.1",
                          "date":  "2026-12-02",
