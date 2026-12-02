@@ -1,6 +1,18 @@
 {
-    "latest":  "0.26.4",
+    "latest":  "0.26.5",
     "versions":  [
+                     {
+                         "version":  "0.26.5",
+                         "date":  "2026-12-03",
+                         "notes":  [
+                                       "Motor\u0027da yapılan kovalar ve testiler kendi dolu hâllerine dönüşür: dolu eşyada \"Boşalınca olur\" seçilir, boş olan doldurulunca o eşya olur.",
+                                       "Dünya \u003e Üretim\u0027e yeni ayarlar: bakır, yakut ve derin cevher (elmas, platin, kobalt, yeşim...) miktarı, lav gölü bolluğu ve lav seviyesi."
+                                   ],
+                         "file":  "Cubrune-0.26.5.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.26.5/Cubrune-0.26.5.zip",
+                         "sha256":  "6dbf9e51416e787d7c2f157bf488c752646d8f912bddf5cafcc776fe5783455a",
+                         "size":  4222959
+                     },
                      {
                          "version":  "0.26.4",
                          "date":  "2026-12-03",
