@@ -1,6 +1,20 @@
 {
-    "latest":  "0.26.3",
+    "latest":  "0.26.4",
     "versions":  [
+                     {
+                         "version":  "0.26.4",
+                         "date":  "2026-12-03",
+                         "notes":  [
+                                       "Yapılar sekmesinde \"Dene\": ev kaydedilir ve bir test dünyasında oyuncunun önüne kurulur.",
+                                       "Yapılar 3B görünümü biyom bloklarını gerçek ova köyü malzemeleriyle gösterir.",
+                                       "Köy teklifleri verilen ve alınan eşyanın simgesini gösterir.",
+                                       "Uzun adlar açılır kutulardan taşmaz, sonu \"...\" ile kısaltılır."
+                                   ],
+                         "file":  "Cubrune-0.26.4.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.26.4/Cubrune-0.26.4.zip",
+                         "sha256":  "c8a28f5e874e1f270d148383e6278e6772ba058b0a79ddced9c0327957bc454e",
+                         "size":  4217074
+                     },
                      {
                          "version":  "0.26.3",
                          "date":  "2026-12-03",
