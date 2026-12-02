@@ -1,6 +1,29 @@
 {
-    "latest":  "0.26.0",
+    "latest":  "0.26.1",
     "versions":  [
+                     {
+                         "version":  "0.26.1",
+                         "date":  "2026-12-02",
+                         "notes":  [
+                                       "Motor denetlendi ve düzeltildi: içerik yüklenemezse Motor varsayılanları gösterir ama artık kaydetmez (gerçek dosyaların üzerine yazmaz).",
+                                       "Kaydedilmemiş iş varken pencereyi kapatmak ya da Vazgeç önce sorar; haritadaki çizimler de sayılır. Kaydet düğmesi değişiklik varken * gösterir, Ctrl+S kaydeder.",
+                                       "MCP gibi başka bir program dosyaları değiştirdiyse Kaydet üzerine yazmadan önce sorar; Vazgeç onların değişikliğini yükler.",
+                                       "Bir kimlik değiştirilince tarifler, düşenler, biyomlar, köy takasları ve yapılar dahil her yerdeki referanslar da değişir.",
+                                       "Sil ve sıfırlama düğmeleri iki kez basılınca çalışır; silmeden önce o kaydı nerelerin kullandığı söylenir.",
+                                       "Kaydedince kırık referanslar (olmayan düşen, biyom, palet ya da takas eşyası) uyarı olarak gösterilir.",
+                                       "Uzun açılır listelerde yazarak arama; Haritalar blok paleti, tarif seçici ve yapı paleti artık kaydırılabiliyor.",
+                                       "Yapılar: katı doldur, kat kopyala/yapıştır, kat ekle/sil ve geri al (Z).",
+                                       "Modellerde Temizle, Bloktan ve boyut değişikliği geri alınabiliyor.",
+                                       "Bloklar listesinde düzenlenemeyen yönlü kopyalar gizlendi, adların yanında kimlik görünüyor.",
+                                       "Yayınla tüm içeriği (dünya, biyomlar, malzemeler, köy, yapılar) dondurur ve launcher\u0027ın açtığı Motor\u0027da da çalışır.",
+                                       "Yaratıklarda köylü biçimi seçilebiliyor, yaşam yerine listeden biyom eklenebiliyor; Köy takaslarında adet 999\u0027a kadar.",
+                                       "MCP: köy verisi ve yapılar düzenlenebiliyor; aynı ürünü veren birden çok tarif sırayla düzenlenebiliyor."
+                                   ],
+                         "file":  "Cubrune-0.26.1.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.26.1/Cubrune-0.26.1.zip",
+                         "sha256":  "25bfb8e0090746c78f16ea869b9e0723a7fd55d0ec2de81d0d059c39ebdc3cc6",
+                         "size":  4185178
+                     },
                      {
                          "version":  "0.26.0",
                          "date":  "2026-12-02",
