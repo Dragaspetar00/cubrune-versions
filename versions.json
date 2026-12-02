@@ -1,6 +1,18 @@
 {
-    "latest":  "0.24.4",
+    "latest":  "0.24.5",
     "versions":  [
+                     {
+                         "version":  "0.24.5",
+                         "date":  "2026-12-02",
+                         "notes":  [
+                                       "Motor\u0027da oyundaki her içerik alanı artık düzenlenebiliyor: yaratıklarda uçuş yüksekliği, evcil, karşılık verir, yağmacı, köylü ve yaşam yeri (biyomlar); eşyalarda dövüş biçimi (kılıç, hançer, mızrak, ikiz kılıç, kalkan, yay); malzemelerde yanma süresi; biyomlarda orman gürültüsünün yalnız eklemesi.",
+                                       "Motor\u0027un model sekmesine Silindir aracı geldi: direk, fıçı, kütük gibi yuvarlak parçalar tek sürüklemede, seçili desenle dolar; Kazı açıkken oyar."
+                                   ],
+                         "file":  "Cubrune-0.24.5.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.24.5/Cubrune-0.24.5.zip",
+                         "sha256":  "d3fa7091876f7cd176c3b13bb665ae56d9f2b52a9aa4852d41533e83b0203d5b",
+                         "size":  4154694
+                     },
                      {
                          "version":  "0.24.4",
                          "date":  "2026-12-01",
