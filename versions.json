@@ -1,6 +1,20 @@
 {
-    "latest":  "0.25.0",
+    "latest":  "0.26.0",
     "versions":  [
+                     {
+                         "version":  "0.26.0",
+                         "date":  "2026-12-02",
+                         "notes":  [
+                                       "Motor\u0027a \"Yapılar\" sekmesi: köy evleri kat kat, blok blok çizilir (boyut, palet, kapı noktası, sol tık fırça, sağ tık boş bırak).",
+                                       "Palette biyom taşı, duvarı, ahşabı, çatısı ve arsanın tezgâhı yer tutucu olarak konabilir; ev her biyomda kendi malzemesiyle kurulur.",
+                                       "Yeni dünyalarda köy evleri bu çizimlerden kurulur (village_house, çöl ve kanyonda village_house_flat, arsaya özel village_house_\u003cno\u003e). Eski dünyaların köyleri değişmez.",
+                                       "Varsayılan çizimler eski evlerin aynısı; ters yöne bakan arsalarda ev bütünüyle döner, tezgâh arka duvarda kalır."
+                                   ],
+                         "file":  "Cubrune-0.26.0.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.26.0/Cubrune-0.26.0.zip",
+                         "sha256":  "60e27d3220c842028d847575d4e8f849d7993855a86905023ce8db3899cf5fcc",
+                         "size":  4211564
+                     },
                      {
                          "version":  "0.25.0",
                          "date":  "2026-12-02",
