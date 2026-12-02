@@ -1,6 +1,20 @@
 {
-    "latest":  "0.24.5",
+    "latest":  "0.25.0",
     "versions":  [
+                     {
+                         "version":  "0.25.0",
+                         "date":  "2026-12-02",
+                         "notes":  [
+                                       "Motor\u0027a \"Köy\" sekmesi geldi: her mesleğin takas teklifleri (ne verilir, ne alınır, kaç adet; meslek başına 8 teklife kadar), köylülerin söyledikleri, köylü isimleri, yağmacı baskınlarının sıklığı ve çete büyüklüğü artık düzenlenebiliyor.",
+                                       "Takas ekranı ikiden fazla teklifi sırayla gösteriyor (\"Diğer teklif 1/3\").",
+                                       "Motor\u0027un Dünya sekmesinde yangının yayılma olasılığı ve aynı anda en çok kaç bloğun yanabileceği ayarlanabiliyor.",
+                                       "Eski içerik klasörleri olduğu gibi çalışır; köy ayarları kaydedilene kadar eski değerler geçerlidir."
+                                   ],
+                         "file":  "Cubrune-0.25.0.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.25.0/Cubrune-0.25.0.zip",
+                         "sha256":  "253c5202d9bbc12a2ac103a5091216aa53f4da68024e91a60a44578ccee4c657",
+                         "size":  4179749
+                     },
                      {
                          "version":  "0.24.5",
                          "date":  "2026-12-02",
