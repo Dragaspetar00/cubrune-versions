@@ -1,6 +1,20 @@
 {
-    "latest":  "0.26.2",
+    "latest":  "0.26.3",
     "versions":  [
+                     {
+                         "version":  "0.26.3",
+                         "date":  "2026-12-03",
+                         "notes":  [
+                                       "Motor\u0027da yazı kutularına imleç geldi: ok tuşları, Home/End, Delete, tıklanan yere imleç; Ctrl+V yapıştırır, Ctrl+C kopyalar.",
+                                       "Dokular sekmesi seçili dokuyu hangi blokların ve eşyaların kullandığını gösterir.",
+                                       "Modeller listesinde her modelin küçük resmi var; yeni düğmeler: Çevir X, Çevir Z, Ters çevir ve Döndür (çeyrek tur).",
+                                       "Eşyalarda yeni \"Ok\" kullanımı: Motor\u0027da yapılan oklar yayla atılır, ok sayacı hepsini sayar."
+                                   ],
+                         "file":  "Cubrune-0.26.3.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.26.3/Cubrune-0.26.3.zip",
+                         "sha256":  "1f3347b7aa39fae38be5dcfce48b040ca4dc2b1eb80d7824f49b7738efbc9fb9",
+                         "size":  4211334
+                     },
                      {
                          "version":  "0.26.2",
                          "date":  "2026-12-03",
