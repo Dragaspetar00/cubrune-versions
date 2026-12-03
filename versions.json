@@ -1,6 +1,19 @@
 {
-    "latest":  "0.26.7",
+    "latest":  "0.26.8",
     "versions":  [
+                     {
+                         "version":  "0.26.8",
+                         "date":  "2026-12-03",
+                         "notes":  [
+                                       "Motor\u0027un Yapılar sekmesinde \"Dağılım %\" ve \"Biyom\": çizilen yapılar yeni dünyalarda köylerin dışında, düz yerlere tek başına kurulur (her 64x64 alanda bu olasılıkla).",
+                                       "Tek başına kurulan yapı bulunduğu biyomun taşını, duvarını ve ahşabını kullanır; köylerin, doğuş noktasının ve suyun üstüne kurulmaz.",
+                                       "Eski dünyalar ve köy evleri değişmez (Dağılım 0 iken yapı yalnız köy arsasında kalır)."
+                                   ],
+                         "file":  "Cubrune-0.26.8.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.26.8/Cubrune-0.26.8.zip",
+                         "sha256":  "ed77ae93f06addb0783c2d56aa3c4368b36a610d58668b8f0ad074887167b6d5",
+                         "size":  4234482
+                     },
                      {
                          "version":  "0.26.7",
                          "date":  "2026-12-03",
