@@ -1,6 +1,19 @@
 {
-    "latest":  "0.26.10",
+    "latest":  "0.26.11",
     "versions":  [
+                     {
+                         "version":  "0.26.11",
+                         "date":  "2026-12-03",
+                         "notes":  [
+                                       "Yapılar\u0027da \"spawn_waystation\" kimlikli bir yapı çizilirse yeni dünyalarda doğuş barınağı onunla, bulunduğu biyomun malzemesiyle kurulur.",
+                                       "Raydan toplanan vagon, onu koyan eşyayı geri verir (Motor\u0027da vagon gibi davranan yeni eşyalar kaybolmaz).",
+                                       "Oyunda denendi: mühürden bekçi uyanıyor, çizilen barınak ve tek başına yapılar yeni dünyada yerinde."
+                                   ],
+                         "file":  "Cubrune-0.26.11.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.26.11/Cubrune-0.26.11.zip",
+                         "sha256":  "238f8fb5efd7a2035e5fc37f2b76adfd1b75d3e85d9f951fd0ab645732541808",
+                         "size":  4242108
+                     },
                      {
                          "version":  "0.26.10",
                          "date":  "2026-12-03",
