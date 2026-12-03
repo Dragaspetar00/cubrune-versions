@@ -1,6 +1,20 @@
 {
-    "latest":  "0.26.9",
+    "latest":  "0.26.10",
     "versions":  [
+                     {
+                         "version":  "0.26.10",
+                         "date":  "2026-12-03",
+                         "notes":  [
+                                       "Motor hatası düzeltildi: kaydırıcı aralığının dışındaki değerler (bekçilerin canı 110, boyu 3.15) sayfa açılınca kırpılıyor ve kaydedilince kayboluyordu; artık yalnız değiştirdiğin değer sınıra çekilir.",
+                                       "Yaratıkların genişlik, boy, can ve hız kaydırıcıları içeriğin izin verdiği tüm aralığı kapsar.",
+                                       "Bekçilerde \"Mühür derinliği\": mühür bu yüksekliğin altındaysa o bekçiyi çağırır; yeni bekçiler de mühürden uyanabilir.",
+                                       "Yaratıklarda \"Lavda yanmaz\" (eskiden yalnız kor bekçisi)."
+                                   ],
+                         "file":  "Cubrune-0.26.10.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.26.10/Cubrune-0.26.10.zip",
+                         "sha256":  "6b6774fb9f8b8df851fbeb18c154b0b5783871714ce87d3115a8255bfd6a3583",
+                         "size":  4241009
+                     },
                      {
                          "version":  "0.26.9",
                          "date":  "2026-12-03",
