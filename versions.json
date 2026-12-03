@@ -1,6 +1,23 @@
 {
-    "latest":  "0.28.1",
+    "latest":  "0.29.0",
     "versions":  [
+                     {
+                         "version":  "0.29.0",
+                         "date":  "2026-12-03",
+                         "notes":  [
+                                       "Boyalı bloklar: 8 renk yün, pişmiş kil ve 11 renk boyalı kil, 6 renk boyalı tahta (üretim masasında boyayla; turuncu, mor, pembe, gri gibi karışık renkler iki boyadan, açık tonlar kemik tozuyla).",
+                                       "Fırında 4 kil + kömürden Pişmiş Kil.",
+                                       "Göllerde ve nehirlerde yüzen balıklar: Dere Alabalığı ve Altın Sazan. Karaya düşerlerse çırpınır ve boğulurlar; avlanınca Çiğ Balık düşürürler.",
+                                       "Olta: üretim masasında 3 çubuk + 2 deri şeritten. Sağ tıkla suya at, balık vurunca kendiliğinden gelir (bazen kemik, deri ya da çubuk takılır). Fırında Pişmiş Balık.",
+                                       "Hedefler: hayatta kalmada sağ üstte sıradaki hedef yazar (odun topla, tahta yap, kazma yap... elmas bul). Tamamlananlar kaydedilir; /hedefler hepsini listeler, H yardımla birlikte gizler.",
+                                       "Düzeltme: sonsuz dünyada doğma noktasından uzakta ölünce yeniden doğarken gökten düşüp ölme sorunu giderildi.",
+                                       "Motor: bloklara renk tonu verilebilir (Bloklar sekmesinde \"Ton K/Y/M\"), listeler tonu gösterir; yaratıklara \"Yüzme\" hızı, eşyalara \"Simge modelden\" seçeneği eklendi; \"--inspect\" listeyi seçili öğeye kaydırır."
+                                   ],
+                         "file":  "Cubrune-0.29.0.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.29.0/Cubrune-0.29.0.zip",
+                         "sha256":  "959b8e1b6244fe9bc29269387b9fe56d5df88f9f395f773b514e79c3b73b788d",
+                         "size":  4541479
+                     },
                      {
                          "version":  "0.28.1",
                          "date":  "2026-12-03",
