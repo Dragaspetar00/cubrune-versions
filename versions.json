@@ -1,6 +1,18 @@
 {
-    "latest":  "0.29.0",
+    "latest":  "0.29.1",
     "versions":  [
+                     {
+                         "version":  "0.29.1",
+                         "date":  "2026-12-03",
+                         "notes":  [
+                                       "Yeni hayvanlar: Kirpi (ormanlarda ve çayırlarda; kemik, bazen meyve düşürür) ve Kunduz (ormanlarda; deri, çubuk ve bazen et düşürür).",
+                                       "Düzeltme: yaratıcı paletinde aşağı kaydırıp arama yapınca liste boş kalıyordu."
+                                   ],
+                         "file":  "Cubrune-0.29.1.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.29.1/Cubrune-0.29.1.zip",
+                         "sha256":  "9de1f9b61ab9ae5988d34238f02e13790776ff2b7beb10df2b7bcdcd30d917fc",
+                         "size":  4542569
+                     },
                      {
                          "version":  "0.29.0",
                          "date":  "2026-12-03",
