@@ -1,6 +1,19 @@
 {
-    "latest":  "0.28.0",
+    "latest":  "0.28.1",
     "versions":  [
+                     {
+                         "version":  "0.28.1",
+                         "date":  "2026-12-03",
+                         "notes":  [
+                                       "Yeni Kobalt aletler: kazma, balta, kürek ve kılıç (örste kobalt külçeden; çelikle yakut arası, 600 kullanım).",
+                                       "Yeni Platin zırh takımı: kask, göğüslük, dizlik ve çizme (örste platin ve nikel külçeden; çelikle yakut arası).",
+                                       "Motor: eşya ve tarif listeleri, tarif yuvaları ve seçim tablosu eşyaların renk tonunu gösterir."
+                                   ],
+                         "file":  "Cubrune-0.28.1.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.28.1/Cubrune-0.28.1.zip",
+                         "sha256":  "bb79ddf4094b1a7b676bc03a388722765ff22a863bd9fe9c5d167c43b82c7c0a",
+                         "size":  4375330
+                     },
                      {
                          "version":  "0.28.0",
                          "date":  "2026-12-03",
