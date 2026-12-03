@@ -1,6 +1,34 @@
 {
-    "latest":  "0.26.12",
+    "latest":  "0.27.0",
     "versions":  [
+                     {
+                         "version":  "0.27.0",
+                         "date":  "2026-12-03",
+                         "notes":  [
+                                       "Köylülerin artık bir günü var: sabah işe gider, mesai bitince köy sancağında toplanır, akşam evine girip sabaha kadar uyur.",
+                                       "Yeni meslekler: Oduncu (köy dışında doğal ağaç keser, yerine fidan diker), Madenci (köyün dışında basamaklı ocak kazar), Muhtar (meydanı bekler, köyün durumunu anlatır) ve Emekli (aşçının evinin önünde taburede oturur).",
+                                       "Çoban hayvanları besler, beslenen çiftler yavrular; köylüler birbirleriyle takas konuşması yapar, tartışınca artık zıplamaz.",
+                                       "Evlilik ve aile: dostluğu büyüyen bekâr köylüler evlenir, aynı evde yaşar, zamanla bebekleri olur (Motor\u0027da ayarlanır).",
+                                       "Kendi köyünü kur: bir Köy Sancağı dik, köylülerle konuşup \"Köyüme davet et\" ile nüfusunu büyüt (en çok 12 kişi). Güvenini kazandığın bir köylüyle evlenebilir, yatakta uyuyunca çocuk sahibi olabilirsin.",
+                                       "Her arsanın kendi evi var: demirci, çiftçi, aşçı ailesi, yazman, muhtarlık, usta, çoban, avcı-oduncu evleri; çift kişilik yataklar, gardırop, sandık, baca, sundurma fenerleri.",
+                                       "Yapı ustaları artık daha büyük, çatılı, döşeli bir ev ve kapısından çıkan çakıl yol yapar; iki usta birlikte çalışır, bitince sıradaki arsaya geçer.",
+                                       "Gardırop bloğu ve kıyafetler: keten gömlek, yün kazak, iş pantolonu, hasır şapka, yün bere, çarık (zırh yuvalarına giyilir, koruma vermez).",
+                                       "Köylülerin vücutları çeşitli: zayıf, normal, kaslı, iri; kadınların kalça ve göğüs ölçüleri ölçülü biçimde farklı.",
+                                       "Sohbet ve komutlar: Enter ile sohbet, / ile komut (/yardım, /zaman, /mod, /ver, /çağır, /ışınla, /iyileş, /doy, /konum, /köy...).",
+                                       "Ağaçlar: alttaki kütük kırılınca üstündeki kütükler ve yapraklar düşer; üstte kütük arttıkça kesmek zorlaşır. Fidanlar ekilip büyür. Koyulan kütükler ve köy direkleri normal kırılır.",
+                                       "Yeni dünyalarda köyler birbirinden daha uzak ve köylerin içinde ağaç bitmez; kapıların önü açık kalır.",
+                                       "Başlangıç evi yenilendi: kapısı, ocağı, üretim masası ve içinde birkaç ucuz eşya olan bir sandığı var. Sandıklar açılıp kapanırken kapağı oynar.",
+                                       "Haritalar artık oyunun içinde yaratıcı modda düzenlenebilir (\"Oyunda düzenle\"); Motor\u0027daki düzenleyici de kaldı, Kır aracı artık tünel açmaz.",
+                                       "Model düzenleyicide Katman sürgüsünün en üst değeri modelin tamamını gösterir (modeller yarım görünmüyor).",
+                                       "Yaratıklar artık boşuna zıplamaz; yalnızca önlerindeki bir basamağı çıkarken zıplar.",
+                                       "Arayüz: tuş yardımı düğmeli iki sütun oldu, envanterde zırh yuvalarının adı ve aile / köy bilgisi görünür.",
+                                       "Motor ve MCP: köylü günü, evlilik ve doğum ayarları (Köy sekmesi, set_village), yeni mesleklerin adı, gücü, kıyafeti ve teklifleri, arsa evleri (Yapılar), gardırop ve kıyafetler düzenlenebilir."
+                                   ],
+                         "file":  "Cubrune-0.27.0.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.27.0/Cubrune-0.27.0.zip",
+                         "sha256":  "b04d4d433b801304552e7e1017740a0db6c8bdcaf84e46314e4fd754db106f31",
+                         "size":  4325583
+                     },
                      {
                          "version":  "0.26.12",
                          "date":  "2026-12-03",
