@@ -1,6 +1,26 @@
 {
-    "latest":  "0.27.2",
+    "latest":  "0.28.0",
     "versions":  [
+                     {
+                         "version":  "0.28.0",
+                         "date":  "2026-12-03",
+                         "notes":  [
+                                       "Eşya simgeleri yenilendi: gümüş, kalay, kobalt, nikel ve platin cevherleri ile külçeleri kendi renklerinde; yeşim, azurit, kehribar ve kaya tuzu, ayaz ve yankı kitapları, elmas kazma ve kılıç, rün kılıcı, kasa çekirdeği, pişmiş domuz, tavuk, yumurta, süt kovası, makas, ekmek ve tava yumurtası artık başka eşyanın simgesini ödünç almıyor.",
+                                       "Yeni tunç: fırında 3 bakır + 1 kalay + kömürden 4 Tunç Külçe; tunç kazma, balta, kürek ve kılıç (demirle çelik arası).",
+                                       "Yeni yiyecekler: Kurabiye, Havuç Çorbası, Etli Güveç, Kuru Et, Elma Suyu ve Meyve Salatası (çorba ve salatadan kase, meyve suyundan şişe geri kalır).",
+                                       "Pusula: elde tutunca yatağının (yoksa doğma noktasının) kaç blok ötede ve hangi yanında olduğunu yazar.",
+                                       "Cep Saati: elde tutunca günün saatini ve gece mi gündüz mü olduğunu yazar.",
+                                       "Çakmak: odun, yaprak ve bitki gibi yanan blokları tutuşturur (64 kullanım).",
+                                       "Demir Uçlu Ok: çakmaktaşı oktan daha çok vurur.",
+                                       "Gölgeler kemik düşürür; Kemik Tozu ekini bir aşama büyütür, fidanı hemen ağaca çevirir.",
+                                       "Motor: eşyalara renk tonu verilebilir (Eşyalar sekmesinde \"Ton K/Y/M\"); simge, eldeki ve yerdeki eşya bu tonla boyanır.",
+                                       "Eski içerikte hiç değiştirilmemiş eşyalar yeni simgeleri bir kez alır; senin boyadığın veya seçtiğin simgeler korunur."
+                                   ],
+                         "file":  "Cubrune-0.28.0.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.28.0/Cubrune-0.28.0.zip",
+                         "sha256":  "aa02fcf6bfbcc8733b20faaeeb3b9beb6599a3e76097843798033f65093efd17",
+                         "size":  4376259
+                     },
                      {
                          "version":  "0.27.2",
                          "date":  "2026-12-03",
