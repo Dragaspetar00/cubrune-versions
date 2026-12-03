@@ -1,6 +1,18 @@
 {
-    "latest":  "0.26.11",
+    "latest":  "0.26.12",
     "versions":  [
+                     {
+                         "version":  "0.26.12",
+                         "date":  "2026-12-03",
+                         "notes":  [
+                                       "Motor\u0027un Köy sekmesinde her mesleğin adı, vuruş gücü ve kıyafeti (gömlek, pantolon, şapka renkleri) değiştirilebilir.",
+                                       "Değiştirilmeyen meslekler eskisi gibi kalır; köylüler yeni adı ve rengi oyunda hemen gösterir."
+                                   ],
+                         "file":  "Cubrune-0.26.12.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.26.12/Cubrune-0.26.12.zip",
+                         "sha256":  "97dfb3398628021c5bdacefb000ab9841ec40024e38220edd7dd7a2378db4455",
+                         "size":  4258169
+                     },
                      {
                          "version":  "0.26.11",
                          "date":  "2026-12-03",
