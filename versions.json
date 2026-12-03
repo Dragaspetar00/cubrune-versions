@@ -1,6 +1,25 @@
 {
-    "latest":  "0.27.0",
+    "latest":  "0.27.1",
     "versions":  [
+                     {
+                         "version":  "0.27.1",
+                         "date":  "2026-12-03",
+                         "notes":  [
+                                       "Köylü ekranı sadeleşti: güven çubuğu davet (4) ve evlilik (12) eşiklerini gösterir, her düğmenin altında neden kapalı olduğu yazar.",
+                                       "Yeni \"Hediye ver\" düğmesi: elindeki eşyadan birini verirsin, güven +2 (yiyecekse +3).",
+                                       "Köylüler seni güvenine göre karşılar; eşin \"Hoş geldin, canım!\" der.",
+                                       "Köyüne davet ettiğin köylü artık eski köyünde ikinci kez görünmez.",
+                                       "Bir köylüyü başka köyüne davet edince eski köyünden taşınır; aynı köylü iki köyde birden yaşamaz.",
+                                       "Kendi köyündeki köylüler, sancağın 24 blok çevresinde yaptığın çatılı evlerin kapılarını ev bilir ve gece içeride uyur.",
+                                       "Senin eşin artık başka bir köylüyle evlenmez.",
+                                       "Eşin kendi köyünde yaşıyorsa (sen köy kurmamış olsan da) yatakta uyuyunca çocuğunuz olabilir.",
+                                       "Köy Sancağı Test dünyasında da köy kurar."
+                                   ],
+                         "file":  "Cubrune-0.27.1.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.27.1/Cubrune-0.27.1.zip",
+                         "sha256":  "34cb65abdb18e7842cba7294986a2124647e10d0b094960c961631e9a34ce1bf",
+                         "size":  4359332
+                     },
                      {
                          "version":  "0.27.0",
                          "date":  "2026-12-03",
