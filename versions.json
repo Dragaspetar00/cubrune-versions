@@ -1,6 +1,20 @@
 {
-    "latest":  "0.26.8",
+    "latest":  "0.26.9",
     "versions":  [
+                     {
+                         "version":  "0.26.9",
+                         "date":  "2026-12-03",
+                         "notes":  [
+                                       "Motor\u0027da yaratıklara \"Mahzen bekçisi\", \"Erim\" ve \"Hazırlık sn\": yeni bekçiler yapılabilir; bekçi yalnız oyuncuyla dövüşür, ölünce mührü açılır.",
+                                       "Yiyeceklerde \"Yiyince kalır\": yiyip bitirince elde kalan eşya (süt kovası eskisi gibi kovaya döner).",
+                                       "Uzun çimenden buğday tohumu düşmesi artık bloğun ek düşmelerinde; Motor\u0027dan değiştirilebilir (eski içerik eskisi gibi).",
+                                       "Bir yaratığın ya da süt kovasının kimliği değişince ürün, yem, bekçilik ve kova kuralları kaybolmaz."
+                                   ],
+                         "file":  "Cubrune-0.26.9.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.26.9/Cubrune-0.26.9.zip",
+                         "sha256":  "bbfa5f950ab6a71c06a0fb6f3c7bc5202beae42c4216360b5355cd43f94f5b0a",
+                         "size":  4247364
+                     },
                      {
                          "version":  "0.26.8",
                          "date":  "2026-12-03",
