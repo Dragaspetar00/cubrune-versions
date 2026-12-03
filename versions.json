@@ -1,6 +1,21 @@
 {
-    "latest":  "0.26.5",
+    "latest":  "0.26.6",
     "versions":  [
+                     {
+                         "version":  "0.26.6",
+                         "date":  "2026-12-03",
+                         "notes":  [
+                                       "Motor yeniden denetlendi, bulunan hatalar düzeltildi: Dene ve Yayınla artık kaydedilmemiş değişiklikleri fark eder, Ctrl+Z bir kimlik değişikliğinin referanslarını kaybetmez.",
+                                       "Dokular ve Haritalar\u0027da Ctrl+Z yine boyamayı / çizimi geri alır; geri alma geçmişi daha az bellek kullanır.",
+                                       "Kova, ok ya da çapa gibi bir eşyanın kimliği değişince işlevini kaybetmez; dökülecek eşya bulunamazsa kova elden gitmez.",
+                                       "Kaydırılan listelerde yazı yanlış satıra gitmez; yapı geri alması ev eklenip silinince karışmaz.",
+                                       "Evcil yaratıklara \"Yem\" ve \"Ürün\" (alet, adet, bekleme süresi) ayarları: yeni bir hayvan istenen eşyayı yer ve istenen ürünü verir."
+                                   ],
+                         "file":  "Cubrune-0.26.6.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.26.6/Cubrune-0.26.6.zip",
+                         "sha256":  "bfc4337246a527d0e1ca1a1dc1cae4578326d641c5d6c07e86866a073196b3ef",
+                         "size":  4214615
+                     },
                      {
                          "version":  "0.26.5",
                          "date":  "2026-12-03",
