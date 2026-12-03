@@ -1,6 +1,19 @@
 {
-    "latest":  "0.26.6",
+    "latest":  "0.26.7",
     "versions":  [
+                     {
+                         "version":  "0.26.7",
+                         "date":  "2026-12-03",
+                         "notes":  [
+                                       "Motor\u0027da yeni ekinler yapılabilir: bitki bloklarında \"Büyüyünce olur\" ile evreler zincirlenir, son evre olgundur (sağ tık ürününü verir ve yeniden eker).",
+                                       "Eşyalarda \"Ekince\": elde tutup tarlaya sağ tıklayınca o bloğu eker; yeni tohumlar böyle yapılır.",
+                                       "Buğday ve havuç eskisi gibi büyür."
+                                   ],
+                         "file":  "Cubrune-0.26.7.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.26.7/Cubrune-0.26.7.zip",
+                         "sha256":  "b711110ea7d8acbccf17e3019e75ac9eeed686ce2141d8dc6519dc5520b38b1c",
+                         "size":  4241220
+                     },
                      {
                          "version":  "0.26.6",
                          "date":  "2026-12-03",
