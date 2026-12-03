@@ -1,6 +1,19 @@
 {
-    "latest":  "0.27.1",
+    "latest":  "0.27.2",
     "versions":  [
+                     {
+                         "version":  "0.27.2",
+                         "date":  "2026-12-03",
+                         "notes":  [
+                                       "Vahşi hayvanlar artık yaratık sınırını doldurmuyor: bir süre sonra yeni köylerde köylü çıkmaması ve oyunun yavaşlaması düzeldi.",
+                                       "Çoban hayvanları daha az çoğaltır (yakında türünden en çok 6).",
+                                       "Evlenince eşin köyüne taşınırsa bunu da söyler."
+                                   ],
+                         "file":  "Cubrune-0.27.2.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.27.2/Cubrune-0.27.2.zip",
+                         "sha256":  "7469bf6819703e73a1e5500e58eca76bd87be43c0ab0af5aa80ee43f74dc95af",
+                         "size":  4361569
+                     },
                      {
                          "version":  "0.27.1",
                          "date":  "2026-12-03",
