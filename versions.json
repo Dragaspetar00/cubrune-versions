@@ -1,6 +1,21 @@
 {
-    "latest":  "0.30.0",
+    "latest":  "0.30.1",
     "versions":  [
+                     {
+                         "version":  "0.30.1",
+                         "date":  "2026-12-19",
+                         "notes":  [
+                                       "Masa, sandalye, saksı, sancak, demir parmaklık, raf, sütun ve diğer modelli süs blokları artık küp gibi değil, göründükleri biçimde çarpışıyor. Sancak artık içinden geçilemiyor.",
+                                       "Balıkçı iskelesi yalnız su kıyısında, ucu suya bakacak biçimde kuruluyor.",
+                                       "Denge: tunç mızrak 8 yerine 6,5, çelik mızrak 9,5 yerine 10,5, tunç bıçak 5,5 yerine 5 vuruyor. Elmas uçlu okun çarpanı 1,7\u0027den 1,5\u0027e indi. Tütsülenmiş balık 7 doyuruyor. Uzun yay 4 halat ve 2 deri kayış istiyor. Değerleri elle değiştirdiysen seninkiler kalır.",
+                                       "Yay elindeyken ok yoksa \"Yay için ok gerekiyor\" uyarısı çıkıyor.",
+                                       "Motor: bloklarda \"Model şekliyle çarpış\", yapılarda \"Su kenarında\" seçeneği eklendi."
+                                   ],
+                         "file":  "Cubrune-0.30.1.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.30.1/Cubrune-0.30.1.zip",
+                         "sha256":  "6583bc1213f46e20dad1d4097baf321a9e0bf5d2e4d526aa2f0262d74e4496d4",
+                         "size":  4600260
+                     },
                      {
                          "version":  "0.30.0",
                          "date":  "2026-12-19",
