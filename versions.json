@@ -1,6 +1,27 @@
 {
-    "latest":  "0.30.1",
+    "latest":  "0.31.0",
     "versions":  [
+                     {
+                         "version":  "0.31.0",
+                         "date":  "2026-12-19",
+                         "notes":  [
+                                       "Üç yeni biyom: Rüzgârlı Bozkır, Yosunlu Kayalık ve Kızıl Çalılık. Yalnız 0.31 ve sonrasında açılan dünyalarda çıkar, eski dünyaların keşfedilmemiş toprağı değişmez.",
+                                       "Beş yeni hayvan: Çakıl Sürüngeni, Yosun Keçisi (beslenip çoğaltılır, makasla yün verir), Rüzgâr Kartalı (saldırınca karşılık verir, dalarak vurur), Yosun Kurbağası ve Kızıl Sıçrayan.",
+                                       "Yeni biyomlardaki köyler kendi malzemeleriyle kurulur.",
+                                       "Sandalye, masa, raf, sancak, silah askısı, tezgâh tentesi, çan ve demir parmaklık koyulurken sana doğru döner. Yönleri dünyayla birlikte kaydedilir.",
+                                       "Pusula artık ekranda dönen bir kadran: yönleri ve eve giden yolu ibreyle gösterir, altında kaç blok kaldığı yazar.",
+                                       "Cep saati gece ve gündüzü gösteren bir kadranla saati ibreyle gösterir.",
+                                       "Olta: atınca misina ve suda sallanan şamandıra görünür. Balık vurunca şamandıra batar, o anda sağ tıklarsan balığı çekersin, geç kalırsan balık kaçar. Yakında balık varsa daha çabuk vurur. Sağlam oltada çekme süresi daha uzun, av daha iyi.",
+                                       "Fıçı ve ahşap kasa sandık gibi açılır. Kırılınca veya yanınca içindekiler dökülür.",
+                                       "Bakır çan çalınca 32 blok içindeki köyün sakinleri bir süre direğin başında toplanır.",
+                                       "Tahta sandalyeye sağ tıklayıp oturabilirsin. Boşluk veya Shift ile kalkarsın.",
+                                       "Motor: bloklarda \"Yerleşince döner\" seçeneği eklendi."
+                                   ],
+                         "file":  "Cubrune-0.31.0.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.31.0/Cubrune-0.31.0.zip",
+                         "sha256":  "5e4a68d45b4ce5137e6c0abca07336eee26e6a2d71bd621a16e6d658acf90473",
+                         "size":  4639396
+                     },
                      {
                          "version":  "0.30.1",
                          "date":  "2026-12-19",
