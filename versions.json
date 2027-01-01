@@ -1,6 +1,40 @@
 {
-    "latest":  "0.31.0",
+    "latest":  "0.32.0",
     "versions":  [
+                     {
+                         "version":  "0.32.0",
+                         "date":  "2027-01-01",
+                         "notes":  [
+                                       "Ana menü yenilendi: Maceralar ve Klasik. Bildiğin hayatta kalma ve yaratıcı oyun artık Klasik\u0027te, dünyaların yerinde duruyor.",
+                                       "Maceralar: yedi türde 28 oynanabilir harita. Her birinde kayıt noktaları, kendi kuralları, üç yıldız ve en iyi dereceler var.",
+                                       "Parkur: İlk Adımlar, Ağaç Tepesi Köyü, Saat Kulesi, Yanardağ, Buz Zirvesi, Yıldız Yolu ve Kanca Vadisi.",
+                                       "Günün Parkuru her gün yeni bir yol kurar, herkese aynısını. Sonsuz Tırmanış\u0027ta altından lav yükselirken kuleye tırmanırsın.",
+                                       "Yıkım: Kalenin Sonu, Son Vardiya, Taş Geçit ve Doksan Saniye. Ayağını kestiğin kule parçalanarak devrilir, art arda yıkım puanı beşe kadar katlar.",
+                                       "Korku: Bekleyenler, Kör Galeri, Adsızlar Mezarlığı ve Gece Bakıcısı. Bakınca donan heykeller, sesini duyup peşine düşen avcılar ve pili biten bir el feneri.",
+                                       "Macera: Yeşim Tapınağı, Fırtınanın Kalbi ve Kum Kralın Mezarı. Sonlarında Taş Dev, Fırtına Yılanı ve Kum Kral bekler.",
+                                       "Arena: Günbatımı Kolezyumu (8 dalga) ve Buz Hisarı (kristali koru, rün toplarını ateşle).",
+                                       "Yapı: Göl Evi, Fener Koyu ve Aklında Tut. Sıradaki bloklar saydam görünür, yanlış koyduğunu tek tıkla geri alırsın.",
+                                       "Bulmaca: Dört Mühür, Suyun Yolu ve Işık Bahçesi. Sandık it, ayna çevir, ezgiyi tekrarla, suyu köye ulaştır.",
+                                       "Motor\u0027da kendi maceranı yap: Haritalar sekmesindeki Macera sayfasında kurallar, tetikler, platformlar ve hazır şablonlar var. Dene ile hemen oynarsın.",
+                                       "Klasik\u0027te hava değişiyor: yağmur, kar, fırtına ve sis. Yağmurda ekinler daha hızlı büyür, balık daha çabuk vurur.",
+                                       "Kızıl ay geceleri: daha çok yaratık, Kızıl Avcı ve daha iyi ganimet. Yıldız kaymasında yakına göktaşı düşebilir.",
+                                       "Bazı sabahlar Gezgin Tüccar gelir, akşama kadar takas yapar.",
+                                       "Bozkır köpeği kemikle, kaya vaşağı çiğ balıkla evcilleşir, seni izler ve korur.",
+                                       "Yeni canlılar: penguen, kaplumbağa, akrep, ayaz hayaleti, İskelet Okçu, Mağara Yarasası, Boynuzlu Azman ve Fitil Böceği.",
+                                       "Hareket eşyaları: Kanca, Planör, Rüzgâr Tılsımı (havada ikinci zıplama), Atılma Çizmesi, Mıknatıs, Tüy Tılsımı, Dönüş Taşı ve Işık Çubuğu. C kancayı atar, Z ya da yön tuşuna iki kez basmak ileri atılır.",
+                                       "7 iksir, yeni tılsımlar, Fırtına Asası, göktaşı aletleri, bomba, yapışkan bomba, yıkım balyozu ve dev düşmanlardan kalan ganimetler.",
+                                       "32 başarım: listesi duraklatma menüsünde.",
+                                       "Çimen, toprak, taş, kum, kütük, yaprak, tahta ve maden dokuları yeniden çizildi. Kurt, gölge, sıçrayan, balıklar ve başka yaratıkların modelleri yenilendi.",
+                                       "Canlılar sana bakar, ölünce devrilip ufalanır. Vuruş, eşya değiştirme, koşu, düşüş, tırmanma ve hasar animasyonları eklendi.",
+                                       "Özgün müzikler: menü, her macera türü, dev düşman dövüşü ve Klasik için. Ayarlar\u0027da \"Müzik\" sürgüsü var. Patlama, gök gürültüsü ve daha birçok yeni ses eklendi.",
+                                       "Eşya ipuçlarında kısa açıklamalar var.",
+                                       "Altındaki delik kapanan su artık yoluna devam eder, suya ulaşan lav taşlaşır."
+                                   ],
+                         "file":  "Cubrune-0.32.0.zip",
+                         "url":  "https://github.com/Dragaspetar00/cubrune-versions/releases/download/v0.32.0/Cubrune-0.32.0.zip",
+                         "sha256":  "85080ad02ba7b9abeda843ba6c6a7624a6677b198db69f76add01af9e8b0863e",
+                         "size":  11504348
+                     },
                      {
                          "version":  "0.31.0",
                          "date":  "2026-12-19",
